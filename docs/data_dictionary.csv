@@ -1,0 +1,18 @@
+﻿column,description,data_type,grain,cleaning_action,example
+order_id,Unikt ID för varje order,INTEGER,Order,Ingen,1001
+orderrad_id,Unikt ID för varje orderrad,INTEGER,Orderrad,Ingen,5001
+orderdatum,Datum när ordern lades,DATETIME,Order,Konvertera till datetime,2024-01-15
+produkt_sku,Produktnummer (Stock Keeping Unit),TEXT,Produkt,Ingen,"PROD-001"
+produktenamn,Namn på produkten,TEXT,Produkt,Ingen,"Datormus"
+kategori,Produktkategori,TEXT,Produkt,Fyll saknade värden,Tillbehör
+antal,Antal sålda enheter,INTEGER,Orderrad,Konvertera till numeric,2
+pris_per_enhet,Pris per enhet (SEK),FLOAT,Orderrad,Konvertera till numeric,299.00
+region,Geografisk region,TEXT,Order,Ingen,Sverige
+kundtyp,Typ av kund,TEXT,Order,Ingen,Privat
+betalmetod,Betalningsmetod,TEXT,Order,Ingen,Kreditkort
+kund_id,Unikt kund-ID,INTEGER,Kund,Ingen,42
+leveransstatus,Status för leverans,TEXT,Orderrad,Ingen,Levererad
+recension_text,Text från kundrecension,TEXT,Orderrad,Ingen,"Bra produkt!"
+recensionsdatum,Datum för recension,DATETIME,Orderrad,Konvertera till datetime,2024-01-20
+betyg,Recensionsbetyg (1-5),INTEGER,Orderrad,Ingen,5
+total_pris,Totalpris (beräknad),FLOAT,Orderrad,pris_per_enhet * antal,598.00
